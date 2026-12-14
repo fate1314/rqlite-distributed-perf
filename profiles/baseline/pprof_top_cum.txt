@@ -1,0 +1,34 @@
+File: rqlited-baseline
+Build ID: 2a93e37d65c4636413dcfa5f312551c06e4099a4
+Type: cpu
+Time: 2026-12-14 10:49:44 CST
+Duration: 15.15s, Total samples = 7.25s (47.85%)
+Showing nodes accounting for 1.38s, 19.03% of 7.25s total
+Dropped 501 nodes (cum <= 0.04s)
+Showing top 25 nodes out of 306
+      flat  flat%   sum%        cum   cum%
+     0.02s  0.28%  0.28%      2.82s 38.90%  net/http.(*conn).serve
+         0     0%  0.28%      2.66s 36.69%  github.com/hashicorp/raft.(*raftState).goFunc.func1
+         0     0%  0.28%      1.73s 23.86%  github.com/hashicorp/raft.(*Raft).runFSM
+         0     0%  0.28%      1.53s 21.10%  github.com/hashicorp/raft.(*Raft).runFSM.func1
+         0     0%  0.28%      1.53s 21.10%  github.com/hashicorp/raft.(*Raft).runFSM.func2 (inline)
+     0.01s  0.14%  0.41%      1.52s 20.97%  github.com/rqlite/rqlite/v8/http.(*Service).ServeHTTP
+         0     0%  0.41%      1.52s 20.97%  net/http.serverHandler.ServeHTTP
+         0     0%  0.41%      1.48s 20.41%  github.com/rqlite/rqlite/v8/store.(*FSM).Apply
+     0.01s  0.14%  0.55%      1.48s 20.41%  github.com/rqlite/rqlite/v8/store.(*Store).fsmApply
+         0     0%  0.55%      1.47s 20.28%  github.com/rqlite/rqlite/v8/store.(*CommandProcessor).Process
+     0.01s  0.14%  0.69%      1.40s 19.31%  github.com/rqlite/rqlite/v8/http.(*Service).execute
+         0     0%  0.69%      1.40s 19.31%  github.com/rqlite/rqlite/v8/http.(*Service).handleExecute
+     1.32s 18.21% 18.90%      1.32s 18.21%  internal/runtime/syscall.Syscall6
+     0.01s  0.14% 19.03%      1.30s 17.93%  github.com/rqlite/rqlite/v8/db.(*DB).Execute
+         0     0% 19.03%      1.30s 17.93%  github.com/rqlite/rqlite/v8/db.(*SwappableDB).Execute
+         0     0% 19.03%      1.30s 17.93%  runtime.systemstack
+         0     0% 19.03%      1.26s 17.38%  github.com/rqlite/rqlite/v8/db.(*DB).executeStmtWithConn
+         0     0% 19.03%      1.26s 17.38%  github.com/rqlite/rqlite/v8/db.(*DB).executeWithConn
+         0     0% 19.03%      1.24s 17.10%  database/sql.withLock
+         0     0% 19.03%      1.21s 16.69%  database/sql.(*Conn).ExecContext
+         0     0% 19.03%      1.21s 16.69%  database/sql.(*DB).execDC
+         0     0% 19.03%      1.21s 16.69%  database/sql.(*DB).execDC.func2
+         0     0% 19.03%      1.19s 16.41%  database/sql.ctxDriverExec
+         0     0% 19.03%      1.19s 16.41%  github.com/rqlite/go-sqlite3.(*SQLiteConn).ExecContext
+         0     0% 19.03%      1.19s 16.41%  github.com/rqlite/go-sqlite3.(*SQLiteConn).exec

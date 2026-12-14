@@ -1,0 +1,34 @@
+File: rqlited-baseline
+Build ID: 2a93e37d65c4636413dcfa5f312551c06e4099a4
+Type: cpu
+Time: 2026-12-14 10:49:44 CST
+Duration: 15.15s, Total samples = 7.25s (47.85%)
+Showing nodes accounting for 4.30s, 59.31% of 7.25s total
+Dropped 501 nodes (cum <= 0.04s)
+Showing top 25 nodes out of 306
+      flat  flat%   sum%        cum   cum%
+     1.32s 18.21% 18.21%      1.32s 18.21%  internal/runtime/syscall.Syscall6
+     1.16s 16.00% 34.21%      1.18s 16.28%  runtime.cgocall
+     0.43s  5.93% 40.14%      0.82s 11.31%  runtime.scanobject
+     0.12s  1.66% 41.79%      0.12s  1.66%  runtime.(*mspan).base (inline)
+     0.11s  1.52% 43.31%      0.11s  1.52%  runtime.futex
+     0.10s  1.38% 44.69%      0.13s  1.79%  runtime.findObject
+     0.10s  1.38% 46.07%      0.10s  1.38%  runtime.memclrNoHeapPointers
+     0.09s  1.24% 47.31%      0.09s  1.24%  runtime.nextFreeFast (inline)
+     0.08s  1.10% 48.41%      0.37s  5.10%  runtime.mallocgcSmallScanNoHeader
+     0.08s  1.10% 49.52%      0.08s  1.10%  runtime.memmove
+     0.07s  0.97% 50.48%      0.07s  0.97%  aeshashbody
+     0.07s  0.97% 51.45%      0.08s  1.10%  runtime.(*mspan).writeHeapBitsSmall
+     0.06s  0.83% 52.28%      0.06s  0.83%  runtime.(*gcBits).bitp (inline)
+     0.06s  0.83% 53.10%      0.87s 12.00%  runtime.gcDrain
+     0.05s  0.69% 53.79%      0.09s  1.24%  runtime.growslice
+     0.05s  0.69% 54.48%      0.05s  0.69%  runtime.usleep
+     0.04s  0.55% 55.03%      0.10s  1.38%  encoding/json.(*decodeState).literalStore
+     0.04s  0.55% 55.59%      0.04s  0.55%  encoding/json.unquoteBytes
+     0.04s  0.55% 56.14%      0.04s  0.55%  runtime.casgstatus
+     0.04s  0.55% 56.69%      0.08s  1.10%  runtime.lock2
+     0.04s  0.55% 57.24%      0.82s 11.31%  runtime.mallocgc
+     0.04s  0.55% 57.79%      0.22s  3.03%  runtime.mallocgcSmallNoscan
+     0.04s  0.55% 58.34%      0.07s  0.97%  runtime.mapaccess1_faststr
+     0.04s  0.55% 58.90%      0.15s  2.07%  runtime.stealWork
+     0.03s  0.41% 59.31%      0.04s  0.55%  runtime.(*mspan).heapBitsSmallForAddr

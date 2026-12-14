@@ -1,0 +1,29 @@
+File: rqlited-optimized
+Build ID: 4daa1b58e0e8f114d02e27a87a626dcef9f74938
+Type: cpu
+Time: 2026-12-14 11:04:58 CST
+Duration: 15.16s, Total samples = 4.41s (29.10%)
+Showing nodes accounting for 0.79s, 17.91% of 4.41s total
+Dropped 368 nodes (cum <= 0.02s)
+Showing top 20 nodes out of 318
+      flat  flat%   sum%        cum   cum%
+     0.01s  0.23%  0.23%      2.07s 46.94%  net/http.(*conn).serve
+         0     0%  0.23%      1.22s 27.66%  github.com/hashicorp/raft.(*raftState).goFunc.func1
+         0     0%  0.23%      1.02s 23.13%  github.com/rqlite/rqlite/v8/http.(*Service).ServeHTTP
+         0     0%  0.23%      1.02s 23.13%  net/http.serverHandler.ServeHTTP
+     0.03s  0.68%  0.91%      0.96s 21.77%  github.com/rqlite/rqlite/v8/http.(*Service).execute
+         0     0%  0.91%      0.96s 21.77%  github.com/rqlite/rqlite/v8/http.(*Service).handleExecute
+         0     0%  0.91%      0.79s 17.91%  github.com/hashicorp/raft.(*Raft).runFSM
+         0     0%  0.91%      0.76s 17.23%  github.com/hashicorp/raft.(*Raft).runFSM.func1
+         0     0%  0.91%      0.76s 17.23%  github.com/hashicorp/raft.(*Raft).runFSM.func2 (inline)
+         0     0%  0.91%      0.75s 17.01%  github.com/rqlite/rqlite/v8/store.(*CommandProcessor).Process
+         0     0%  0.91%      0.75s 17.01%  github.com/rqlite/rqlite/v8/store.(*FSM).Apply
+         0     0%  0.91%      0.75s 17.01%  github.com/rqlite/rqlite/v8/store.(*Store).fsmApply
+     0.75s 17.01% 17.91%      0.75s 17.01%  internal/runtime/syscall.Syscall6
+         0     0% 17.91%      0.65s 14.74%  syscall.RawSyscall6
+         0     0% 17.91%      0.62s 14.06%  github.com/rqlite/rqlite/v8/db.(*DB).Execute
+         0     0% 17.91%      0.62s 14.06%  github.com/rqlite/rqlite/v8/db.(*DB).executeWithConn
+         0     0% 17.91%      0.62s 14.06%  github.com/rqlite/rqlite/v8/db.(*SwappableDB).Execute
+         0     0% 17.91%      0.62s 14.06%  syscall.Syscall
+         0     0% 17.91%      0.57s 12.93%  runtime.systemstack
+         0     0% 17.91%      0.56s 12.70%  database/sql.withLock

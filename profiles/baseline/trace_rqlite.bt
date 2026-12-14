@@ -1,0 +1,27 @@
+tracepoint:syscalls:sys_enter_fdatasync /comm == "rqlited-baselin"/ {
+  @fsync_start[tid] = nsecs;
+}
+tracepoint:syscalls:sys_exit_fdatasync /@fsync_start[tid]/ {
+  $dur = (nsecs - @fsync_start[tid]) / 1000;
+  @fdatasync_us = hist($dur);
+  @fdatasync_count = count();
+  @fdatasync_total_us = sum($dur);
+  delete(@fsync_start[tid]);
+}
+tracepoint:syscalls:sys_enter_fsync /comm == "rqlited-baselin"/ {
+  @fsync2_start[tid] = nsecs;
+}
+tracepoint:syscalls:sys_exit_fsync /@fsync2_start[tid]/ {
+  $dur = (nsecs - @fsync2_start[tid]) / 1000;
+  @fsync_us = hist($dur);
+  @fsync_count = count();
+  @fsync_total_us = sum($dur);
+  delete(@fsync2_start[tid]);
+}
+kprobe:tcp_sendmsg /comm == "rqlited-baselin"/ {
+  @tcp_send_count = count();
+  @tcp_send_bytes = sum(arg2);
+}
+interval:s:12 {
+  exit();
+}
